@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+html { --bg: 246 239 226; --c50: 255 250 240; --c200: 243 233 214; --c300: 228 213 185; --ink: 59 47 37; --soft: 138 122 104; --accent: 180 87 47; --accentd: 143 67 35; }
+html[data-theme="dark"] { --bg: 28 22 18; --c50: 44 35 29; --c200: 58 47 39; --c300: 78 64 53; --ink: 243 233 214; --soft: 168 152 134; --accent: 217 119 75; --accentd: 238 156 114; color-scheme: dark; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: rgb(var(--bg)); transition: background .2s; }
+.col-over { outline: 2px dashed #b4572f; outline-offset: -4px; }
+.pop { animation: pop .2s ease-out; }
+@keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
